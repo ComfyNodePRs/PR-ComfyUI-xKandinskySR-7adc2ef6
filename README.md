@@ -25,6 +25,27 @@ The node pack is self-contained and does not depend on the official `kandinsky-i
 
 Category in the node menu: `xKandinskySR`.
 
+## Installation
+
+```bash
+cd ComfyUI/custom_nodes
+git clone https://github.com/zpmljzzc/ComfyUI-xKandinskySR.git
+```
+
+Install the dependencies into the same Python environment ComfyUI uses:
+
+```bash
+python -m pip install -r ComfyUI-xKandinskySR/requirements.txt
+```
+
+> On the Windows portable build `python` is not on `PATH`; use `python_embeded\python.exe -m pip install -r ...` from the ComfyUI root instead.
+>
+> `torch`, `diffusers`, `transformers`, `accelerate`, `numpy` and `Pillow` already ship with ComfyUI, so pip will usually report them as satisfied. The ones most likely to be missing are `gguf` (required for GGUF bundles) and `omegaconf`.
+
+Restart ComfyUI. The four nodes appear under the `xKandinskySR` category.
+
+Then place your model bundles in `ComfyUI/models/xkandinsky_sr/` — see [Model Installation](#model-installation) below.
+
 ## Model Installation
 
 Create the model folder **inside ComfyUI's models directory**:
