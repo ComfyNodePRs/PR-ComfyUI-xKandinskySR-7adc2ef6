@@ -30,3 +30,4 @@ Repository = "https://github.com/zpmljzzc/ComfyUI-xKandinskySR"
 [tool.comfy]
 PublisherId = "zpmljzzc"
 DisplayName = "xKandinskySR"
+Icon = "https://raw.githubusercontent.com/zpmljzzc/ComfyUI-xKandinskySR/main/assets/icon.png"
