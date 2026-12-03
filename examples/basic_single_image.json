@@ -1,0 +1,302 @@
+{
+  "id": "a9ee0991-5953-4111-8318-5c4127b07b2c",
+  "revision": 0,
+  "last_node_id": 19,
+  "last_link_id": 26,
+  "nodes": [
+    {
+      "id": 13,
+      "type": "XKandinskyUpscale",
+      "pos": [
+        1927.0636475776957,
+        -322.36656882587175
+      ],
+      "size": [
+        251.94220084755125,
+        690.5358770137498
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "XKANDINSKY_IMAGE_SR_MODEL",
+          "link": 15
+        },
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 26
+        },
+        {
+          "localized_name": "scale",
+          "name": "scale",
+          "type": "COMBO",
+          "widget": {
+            "name": "scale"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "creativity",
+          "name": "creativity",
+          "type": "INT",
+          "widget": {
+            "name": "creativity"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "alpha_mode",
+          "name": "alpha_mode",
+          "type": "COMBO",
+          "widget": {
+            "name": "alpha_mode"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            25
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "XKandinskyUpscale",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "x2",
+        4,
+        "discard"
+      ],
+      "widgets_values_named": {
+        "scale": "x2",
+        "creativity": 4,
+        "alpha_mode": "discard"
+      }
+    },
+    {
+      "id": 14,
+      "type": "XKandinskyLoadImage",
+      "pos": [
+        1506.0754554810837,
+        -151.52279812005625
+      ],
+      "size": [
+        392.62708618435454,
+        309.70012497212895
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "upload",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "XKandinskyLoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "example.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 15,
+      "type": "XKandinskyLoadModel",
+      "pos": [
+        1506.0754554810835,
+        -322.36656882587175
+      ],
+      "size": [
+        392.62708618435465,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model_name",
+          "name": "model_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "model_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "device",
+          "name": "device",
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "XKANDINSKY_IMAGE_SR_MODEL",
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "XKandinskyLoadModel",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "Kandinsky-ImageSR-2.0-GGUF",
+        "cuda"
+      ],
+      "widgets_values_named": {
+        "model_name": "Kandinsky-ImageSR-2.0-GGUF",
+        "device": "cuda"
+      }
+    },
+    {
+      "id": 19,
+      "type": "PreviewImage",
+      "pos": [
+        2209.109736623316,
+        -322.3665688258717
+      ],
+      "size": [
+        385.58662396359614,
+        690.5358770137498
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 25
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
+    }
+  ],
+  "links": [
+    [
+      15,
+      15,
+      0,
+      13,
+      0,
+      "XKANDINSKY_IMAGE_SR_MODEL"
+    ],
+    [
+      25,
+      13,
+      0,
+      19,
+      0,
+      "IMAGE"
+    ],
+    [
+      26,
+      14,
+      0,
+      13,
+      1,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "workspace_info": {
+      "id": "enTfY5Pk1BSqftmZH2Du_"
+    },
+    "ue_links": [],
+    "ds": {
+      "scale": 1.7985878990922022,
+      "offset": [
+        -1517.550228347382,
+        415.8303655433647
+      ]
+    },
+    "links_added_by_ue": []
+  },
+  "version": 0.4
+}

@@ -1,0 +1,32 @@
+[project]
+name = "xkandinsky-sr"
+description = "Fully local Kandinsky ImageSR 2.0 nodes for ComfyUI (BF16 and GGUF, no Hub access)."
+version = "0.1.0"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "zpmljzzc" }]
+dependencies = [
+    "torch>=2.6",
+    "diffusers>=0.41.0",
+    "huggingface-hub>=1.32",
+    "numpy>=1.26",
+    "Pillow>=10.0",
+    "safetensors>=0.8",
+    "gguf>=0.19,<1",
+    "accelerate>=0.31.0",
+    "transformers>=5.20,<6",
+    "omegaconf>=2.3",
+]
+
+classifiers = [
+    "Operating System :: OS Independent",
+    "Environment :: GPU :: NVIDIA CUDA",
+]
+
+[project.urls]
+Repository = "https://github.com/zpmljzzc/ComfyUI-xKandinskySR"
+"Bug Tracker" = "https://github.com/zpmljzzc/ComfyUI-xKandinskySR/issues"
+
+[tool.comfy]
+PublisherId = "zpmljzzc"
+DisplayName = "xKandinskySR"

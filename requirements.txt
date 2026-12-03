@@ -1,0 +1,10 @@
+torch>=2.6
+diffusers>=0.41.0
+huggingface-hub>=1.32
+numpy>=1.26
+Pillow>=10.0
+safetensors>=0.8
+gguf>=0.19,<1
+accelerate>=0.31.0
+transformers>=5.20,<6
+omegaconf>=2.3
