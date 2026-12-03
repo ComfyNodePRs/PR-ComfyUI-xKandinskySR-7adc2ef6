@@ -27,6 +27,14 @@ Category in the node menu: `xKandinskySR`.
 
 ## Installation
 
+**Option A — ComfyUI Manager.** Search for `xkandinsky-sr` in the Manager and install it, or run:
+
+```bash
+comfy node install xkandinsky-sr
+```
+
+**Option B — manual clone.**
+
 ```bash
 cd ComfyUI/custom_nodes
 git clone https://github.com/zpmljzzc/ComfyUI-xKandinskySR.git
